@@ -1,0 +1,11 @@
+.claude/skills/weekly/
+weekly/
+├── SKILL.md
+├── scripts/      (the four .py files)
+└── references/   (docx_formatting.md)
+.claude/skills/weekly/SKILL.md
+.claude/skills/weekly/scripts/inspect_docx.py
+.claude/skills/weekly/scripts/docx_report.py
+.claude/skills/weekly/scripts/docx_math.py
+.claude/skills/weekly/scripts/extract_pdf_figure.py
+.claude/skills/weekly/references/docx_formatting.md
