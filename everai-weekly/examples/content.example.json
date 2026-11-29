@@ -1,0 +1,101 @@
+{
+  "year": 2026,
+  "week": 49,
+  "report_date": "2026-12-05",
+  "report_date_long": "Saturday, 5 December 2026",
+  "week_ending": "2026-12-04",
+  "week_ending_short": "4 Dec 2026",
+  "subtitle": "EXAMPLE — replace every field each week",
+  "outlook": "POSITIVE",
+  "outlook_note": "Unchanged from Week 48",
+  "salient": [
+    {
+      "lead": "No new company data.",
+      "text": "No operating KPIs were supplied this week; company figures are carried over from Week 48."
+    },
+    {
+      "lead": "News:",
+      "text": "Summarise the most important EverAI / Candy.ai news of the past 7 days here, or say none was found."
+    },
+    {
+      "lead": "Markets:",
+      "text": "One line on how the live peer basket moved this week."
+    }
+  ],
+  "verdict": [
+    {
+      "lead": "Outlook held at POSITIVE. ",
+      "text": "Explain in 2–3 sentences whether this week's evidence changes the view."
+    }
+  ],
+  "themes": [
+    {
+      "mark": "flat",
+      "lead": "Distribution leadership.",
+      "text": "#4 gen-AI web product; ~47% of companion visits in the a16z Top 50. No change."
+    }
+  ],
+  "stats": [
+    {
+      "metric": "Users",
+      "value": "~60M",
+      "change": "–"
+    },
+    {
+      "metric": "Monthly unique visits",
+      "value": "20M",
+      "change": "–"
+    }
+  ],
+  "kpis": [
+    {
+      "metric": "Registered users",
+      "this_week": "~60M",
+      "last_week": "~60M",
+      "change": "–",
+      "status": "No change / data needed",
+      "source": "Deck p.2"
+    }
+  ],
+  "kpi_note": "Company KPIs carried over: no new company data this week.",
+  "news": [
+    {
+      "date": "2026-12-02",
+      "mark": "flat",
+      "headline": "Example headline",
+      "summary": "One-sentence summary and why it matters for EverAI.",
+      "source_name": "Publisher",
+      "url": "https://example.com/article"
+    }
+  ],
+  "news_search_note": "Searched: \"EverAI\", \"Candy.ai\", \"AI companion app\" news, past 7 days.",
+  "peer_commentary": [
+    {
+      "mark": "flat",
+      "lead": "Example.",
+      "text": "What the basket move says about an EverAI growth lever."
+    }
+  ],
+  "next_steps": [
+    {
+      "n": 1,
+      "action": "Make the growth dashboard weekly",
+      "phase": "Now",
+      "status": "No change / data needed"
+    }
+  ],
+  "risks": [
+    {
+      "lead": "Payment and banking access:",
+      "text": "a processor or acquiring bank exits the adult category."
+    }
+  ],
+  "watchlist": [
+    "Weekly DAU/MAU and D1/D7/D30 retention."
+  ],
+  "bottom_line": "One or two sentences.",
+  "sources": [
+    "EverAI Candidate Handbook (privacy notice dated 07 Apr 2026).",
+    "Yahoo Finance chart API (live peer prices)."
+  ]
+}

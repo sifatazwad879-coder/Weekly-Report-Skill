@@ -1,0 +1,302 @@
+{
+  "year": 2026,
+  "week": 48,
+  "report_date": "2026-11-28",
+  "report_date_long": "Saturday, 28 November 2026",
+  "week_ending": "2026-11-27",
+  "week_ending_short": "27 Nov 2026",
+  "subtitle": "Distribution won; depth and breadth next",
+  "outlook": "POSITIVE",
+  "outlook_note": "Baseline edition",
+  "_note": "Baseline for the scheduled runs. The Week 48 PDF/DOCX in this folder are the full 9-page edition built from the EverAI Candidate Handbook, the a16z Top 50 list and a 2024 Yahoo Finance CSV. peers.csv holds LIVE prices to 2026-11-27 for week-on-week comparison.",
+  "salient": [
+    {
+      "lead": "Scale confirmed:",
+      "text": "almost 60M users since the September 2023 launch; #4 gen-AI web product worldwide (20M monthly unique visits)."
+    },
+    {
+      "lead": "Management tone:",
+      "text": "Expansionary. Next targets 100M, then 500M users; four new features shipped (Cam, Candy Roulette, Shorts, Creators)."
+    },
+    {
+      "lead": "Expect:",
+      "text": "a shift from acquisition-led to depth-led growth (video, live streaming, languages), then multi-product."
+    }
+  ],
+  "verdict": [
+    {
+      "lead": "Candy.ai has already won distribution. ",
+      "text": "20M monthly visits: >2x Character.ai and ~5x SpicyChat; ~47% of companion traffic in the a16z Top 50."
+    },
+    {
+      "lead": "100M reachable; 500M not on the current model. ",
+      "text": "Historic pace (~1.9M net users/month) passes 100M around end-2027; 500M needs new markets and products."
+    },
+    {
+      "lead": "The binding limit is permission to operate. ",
+      "text": "As an 18+ platform, growth depends on payment partners, banks and app-store policy."
+    }
+  ],
+  "themes": [
+    {
+      "mark": "up",
+      "lead": "Distribution leadership.",
+      "text": "#4 gen-AI web product; ~47% of companion visits in the a16z Top 50."
+    },
+    {
+      "mark": "up",
+      "lead": "Shipping speed is the moat.",
+      "text": "400–500+ merged PRs a month; four new surfaces."
+    },
+    {
+      "mark": "up",
+      "lead": "Monetisation proven early.",
+      "text": "“Eight-figure” annualised revenue within a year, on a $10M seed."
+    },
+    {
+      "mark": "flat",
+      "lead": "Wide roadmap.",
+      "text": "16+ languages, AI video, live streaming, AR/VR; no ship dates."
+    },
+    {
+      "mark": "down",
+      "lead": "Permission risk.",
+      "text": "Dependence on payment processors, banks, app stores and age-verification rules."
+    },
+    {
+      "mark": "down",
+      "lead": "Monolith headroom.",
+      "text": "Postgres 1.81TB, “growing fast”; needs a data-tier plan before 100M."
+    }
+  ],
+  "stats": [
+    {
+      "metric": "Users (c. Apr-26)",
+      "value": "~60M",
+      "change": "–"
+    },
+    {
+      "metric": "Progress to 100M / 500M",
+      "value": "60% / 12%",
+      "change": "–"
+    },
+    {
+      "metric": "Monthly unique visits",
+      "value": "20M",
+      "change": "–"
+    },
+    {
+      "metric": "Global gen-AI web rank",
+      "value": "#4",
+      "change": "–"
+    },
+    {
+      "metric": "Annualised revenue",
+      "value": "8-figure+",
+      "change": "–"
+    },
+    {
+      "metric": "HTTP requests / 30 days",
+      "value": "10B+",
+      "change": "–"
+    },
+    {
+      "metric": "Merged PRs / month",
+      "value": "400–500+",
+      "change": "–"
+    }
+  ],
+  "kpis": [
+    {
+      "metric": "Registered users",
+      "this_week": "~60M",
+      "last_week": "n/a (baseline)",
+      "change": "–",
+      "status": "On track",
+      "source": "Deck p.2, p.6"
+    },
+    {
+      "metric": "Monthly unique visits",
+      "this_week": "20M",
+      "last_week": "n/a (baseline)",
+      "change": "–",
+      "status": "Ahead",
+      "source": "Deck p.5 (a16z)"
+    },
+    {
+      "metric": "Share of companion traffic (Top 50)",
+      "this_week": "47%",
+      "last_week": "n/a (baseline)",
+      "change": "–",
+      "status": "Ahead",
+      "source": "Our calc."
+    },
+    {
+      "metric": "Annualised revenue",
+      "this_week": "8-figure+",
+      "last_week": "n/a (baseline)",
+      "change": "–",
+      "status": "Data needed",
+      "source": "Deck p.5"
+    },
+    {
+      "metric": "Retention (D1 / D7 / D30)",
+      "this_week": "–",
+      "last_week": "n/a (baseline)",
+      "change": "–",
+      "status": "Data needed",
+      "source": "—"
+    },
+    {
+      "metric": "Payer conversion · ARPPU · CAC payback",
+      "this_week": "–",
+      "last_week": "n/a (baseline)",
+      "change": "–",
+      "status": "Data needed",
+      "source": "—"
+    },
+    {
+      "metric": "Requests / 30 days (peak day)",
+      "this_week": "10B+ (400M+)",
+      "last_week": "n/a (baseline)",
+      "change": "–",
+      "status": "As expected",
+      "source": "Deck p.11"
+    },
+    {
+      "metric": "Postgres database size",
+      "this_week": "1.81TB",
+      "last_week": "n/a (baseline)",
+      "change": "–",
+      "status": "Watch",
+      "source": "Deck p.11"
+    },
+    {
+      "metric": "Merged PRs / month",
+      "this_week": "400–500+",
+      "last_week": "n/a (baseline)",
+      "change": "–",
+      "status": "Ahead",
+      "source": "Deck p.11"
+    },
+    {
+      "metric": "Roadmap: languages · video · live · AR/VR",
+      "this_week": "Announced",
+      "last_week": "n/a (baseline)",
+      "change": "–",
+      "status": "Watch",
+      "source": "Deck p.6"
+    }
+  ],
+  "news": [],
+  "peer_commentary": [],
+  "next_steps": [
+    {
+      "n": 1,
+      "action": "Make the growth dashboard weekly",
+      "phase": "Now",
+      "status": "Not started (baseline)"
+    },
+    {
+      "n": 2,
+      "action": "Win back dormant users using Memory",
+      "phase": "Now",
+      "status": "Not started (baseline)"
+    },
+    {
+      "n": 3,
+      "action": "Localisation sprint: top 5 non-English markets",
+      "phase": "Now",
+      "status": "Not started (baseline)"
+    },
+    {
+      "n": 4,
+      "action": "Make payments resilient (several PSPs, chargeback watch)",
+      "phase": "Now",
+      "status": "Not started (baseline)"
+    },
+    {
+      "n": 5,
+      "action": "Package AI video stories as a premium tier",
+      "phase": "Next",
+      "status": "Not started (baseline)"
+    },
+    {
+      "n": 6,
+      "action": "Scale Creators as an acquisition channel",
+      "phase": "Next",
+      "status": "Not started (baseline)"
+    },
+    {
+      "n": 7,
+      "action": "Build owned channels (SEO, community, referrals)",
+      "phase": "Next",
+      "status": "Not started (baseline)"
+    },
+    {
+      "n": 8,
+      "action": "Scale out the data tier before 100M",
+      "phase": "Next",
+      "status": "Not started (baseline)"
+    },
+    {
+      "n": 9,
+      "action": "Launch AI live streaming on the Cam foundation",
+      "phase": "Later",
+      "status": "Not started (baseline)"
+    },
+    {
+      "n": 10,
+      "action": "SFW sister products, starting with the interactive-story app",
+      "phase": "Later",
+      "status": "Not started (baseline)"
+    },
+    {
+      "n": 11,
+      "action": "Keep AR/VR as a small option",
+      "phase": "Later",
+      "status": "Not started (baseline)"
+    }
+  ],
+  "risks": [
+    {
+      "lead": "Payment and banking access:",
+      "text": "a processor or acquiring bank exits the adult category."
+    },
+    {
+      "lead": "Regulation:",
+      "text": "age-verification and AI-companion rules tighten across key markets."
+    },
+    {
+      "lead": "Inference costs:",
+      "text": "video and live streaming lift GPU cost per user faster than ARPU."
+    },
+    {
+      "lead": "Competition from general assistants",
+      "text": "(ChatGPT, Meta AI) adding companion features."
+    },
+    {
+      "lead": "Platform gatekeepers:",
+      "text": "app-store policy limits mobile reach for the core product."
+    },
+    {
+      "lead": "Data-tier scaling:",
+      "text": "the database becomes a bottleneck before 100M."
+    }
+  ],
+  "watchlist": [
+    "Weekly DAU/MAU and D1/D7/D30 retention.",
+    "Payer conversion, ARPPU, CAC by channel and payback months.",
+    "Language rollout order and date of the first non-English launch.",
+    "Adoption of Cam, Roulette, Shorts and Creators (share of DAU).",
+    "Payment approval rate and chargeback ratio by PSP.",
+    "Go/no-go on a 4–6 week web MVP for the interactive-story concept."
+  ],
+  "bottom_line": "Operating outlook POSITIVE. Scale, speed and safety foundations support 100M; 500M depends on retention/unit-economics data, payment partners, and SFW mobile-first products.",
+  "sources": [
+    "EverAI Candidate Handbook (privacy notice dated 07 Apr 2026).",
+    "a16z Top 50 Gen AI Web Products (Similarweb PRO), as reproduced in the deck.",
+    "Yahoo Finance dataset as supplied (2024 snapshot) for the Week 48 PDF; live Yahoo Finance prices in peers.csv."
+  ],
+  "web_only": true
+}
