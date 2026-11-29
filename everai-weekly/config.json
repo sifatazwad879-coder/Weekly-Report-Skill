@@ -1,0 +1,120 @@
+{
+  "company": "EverAI Limited — Candy.ai",
+  "timezone": "Asia/Dhaka",
+  "schedule": "Every Saturday 09:00 Asia/Dhaka",
+  "artifact_url": "https://claude.ai/artifact/DbiN6rF1LcmWFdEAkVj2LR",
+  "peer_groups": {
+    "Content & interactive entertainment": [
+      [
+        "NFLX",
+        "Netflix"
+      ],
+      [
+        "9766.T",
+        "Konami Group"
+      ],
+      [
+        "601595.SS",
+        "Shanghai Film"
+      ],
+      [
+        "603096.SS",
+        "Thinkingdom Media"
+      ],
+      [
+        "002425.SZ",
+        "Kaiser (China) Culture"
+      ],
+      [
+        "301025.SZ",
+        "Dook Media"
+      ]
+    ],
+    "Consumer internet platforms": [
+      [
+        "3690.HK",
+        "Meituan"
+      ],
+      [
+        "VEND.OL",
+        "Vend Marketplaces (ex-Schibsted)"
+      ],
+      [
+        "YELP",
+        "Yelp"
+      ],
+      [
+        "KINV-B.ST",
+        "Kinnevik"
+      ],
+      [
+        "ENT.L",
+        "Entain"
+      ]
+    ],
+    "Acquisition & ad-tech": [
+      [
+        "ACROUD.ST",
+        "Acroud"
+      ],
+      [
+        "300058.SZ",
+        "BlueFocus Intelligent Comms"
+      ],
+      [
+        "300766.SZ",
+        "Merit Interactive"
+      ],
+      [
+        "ALINV.PA",
+        "Invibes Advertising"
+      ],
+      [
+        "HCO.PA",
+        "High Co."
+      ]
+    ],
+    "Trust, safety & payments": [
+      [
+        "TEP.PA",
+        "Teleperformance"
+      ],
+      [
+        "4704.T",
+        "Trend Micro"
+      ],
+      [
+        "688023.SS",
+        "DBAPPSecurity"
+      ],
+      [
+        "V",
+        "Visa"
+      ],
+      [
+        "PAGS",
+        "PagSeguro Digital"
+      ]
+    ],
+    "AI compute, devices & XR": [
+      [
+        "005930.KS",
+        "Samsung Electronics"
+      ],
+      [
+        "6857.T",
+        "Advantest"
+      ],
+      [
+        "TOBII.ST",
+        "Tobii"
+      ]
+    ]
+  },
+  "peer_notes": [
+    "Schibsted renamed Vend Marketplaces (VEND.OL) after its 2025 split; SCHA.OL no longer quotes.",
+    "HashiCorp (HCP) removed: acquired by IBM and delisted. Basket is now 24 names.",
+    "Live tickers use primary listings, so levels are not directly comparable with the 2024 CSV snapshot used in Weeks 48-49."
+  ],
+  "repo_url": "https://github.com/sifatazwad879-coder/Weekly-Report-Skill"
+}
