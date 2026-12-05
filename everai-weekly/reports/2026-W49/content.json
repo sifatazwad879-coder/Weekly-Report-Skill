@@ -1,0 +1,359 @@
+{
+  "year": 2026,
+  "week": 49,
+  "report_date": "2026-12-05",
+  "report_date_long": "Saturday, 5 December 2026",
+  "week_ending": "2026-12-04",
+  "week_ending_short": "4 Dec 2026",
+  "subtitle": "No new company data; Character.AI sale and new US bills raise the bar on age checks and user data",
+  "outlook": "POSITIVE",
+  "outlook_note": "Unchanged from Week 48: this week's news is about the category and a rival, not EverAI",
+  "salient": [
+    {
+      "lead": "No new company data.",
+      "text": "No dated, cited source gave new EverAI or Candy.ai figures between 28 Nov and 4 Dec. All KPIs are carried over from Week 48."
+    },
+    {
+      "lead": "News:",
+      "text": "Character.AI's bankruptcy auction produced a winning bid worth over $32M; adult users' chat histories would go to the buyer if the court approves (hearing 7–8 Dec). A Missouri bill would bar minors from companion chatbots and require age verification. On 2 Dec, the EU AI Act's grace period for marking AI-generated content ended for existing systems."
+    },
+    {
+      "lead": "Markets:",
+      "text": "The peer basket slipped a median 1.0% over the week. Content names fell most (−5.3%); AI compute, devices & XR rose (+5.4%)."
+    }
+  ],
+  "verdict": [
+    {
+      "lead": "Outlook held at POSITIVE. ",
+      "text": "Nothing this week changes EverAI's operating picture: there was no company news and no new figures. The Week 48 case on distribution, shipping speed and early monetisation still stands."
+    },
+    {
+      "lead": "The bar on age checks and data keeps rising. ",
+      "text": "New US state bills, Apple's 18+ rule (and its removal of Talkie in late November), and the fight over Character.AI's chat logs all point the same way. Regulators and gatekeepers now expect verified age and careful handling of intimate chat data. Candy.ai is 18+ and web-first, which helps, but it should be able to prove both."
+    },
+    {
+      "lead": "A rival in transition is an opening. ",
+      "text": "Character.AI's change of owner and the uncertainty over its users' data may push some adult users to look elsewhere. This is a chance for acquisition, provided the trust and privacy story is clear."
+    }
+  ],
+  "themes": [
+    {
+      "mark": "up",
+      "lead": "Distribution leadership.",
+      "text": "#4 gen-AI web product; ~47% of companion visits in the a16z Top 50. No change."
+    },
+    {
+      "mark": "up",
+      "lead": "Shipping speed is the moat.",
+      "text": "400–500+ merged PRs a month; four new surfaces. No change."
+    },
+    {
+      "mark": "up",
+      "lead": "Monetisation proven early.",
+      "text": "“Eight-figure” annualised revenue within a year, on a $10M seed. No change."
+    },
+    {
+      "mark": "flat",
+      "lead": "Wide roadmap.",
+      "text": "16+ languages, AI video, live streaming, AR/VR; no ship dates. No change."
+    },
+    {
+      "mark": "down",
+      "lead": "Permission risk.",
+      "text": "Dependence on payment processors, banks, app stores and age-verification rules. This week: Missouri bill would require age verification; EU AI Act marking duty in force from 2 Dec for existing systems."
+    },
+    {
+      "mark": "down",
+      "lead": "Monolith headroom.",
+      "text": "Postgres 1.81TB, “growing fast”; needs a data-tier plan before 100M. No change."
+    }
+  ],
+  "stats": [
+    {
+      "metric": "Users (c. Apr-26)",
+      "value": "~60M",
+      "change": "–"
+    },
+    {
+      "metric": "Progress to 100M / 500M",
+      "value": "60% / 12%",
+      "change": "–"
+    },
+    {
+      "metric": "Monthly unique visits",
+      "value": "20M",
+      "change": "–"
+    },
+    {
+      "metric": "Global gen-AI web rank",
+      "value": "#4",
+      "change": "–"
+    },
+    {
+      "metric": "Annualised revenue",
+      "value": "8-figure+",
+      "change": "–"
+    },
+    {
+      "metric": "HTTP requests / 30 days",
+      "value": "10B+",
+      "change": "–"
+    },
+    {
+      "metric": "Merged PRs / month",
+      "value": "400–500+",
+      "change": "–"
+    }
+  ],
+  "kpis": [
+    {
+      "metric": "Registered users",
+      "this_week": "~60M",
+      "last_week": "~60M",
+      "change": "–",
+      "status": "No change / data needed",
+      "source": "Deck p.2, p.6"
+    },
+    {
+      "metric": "Monthly unique visits",
+      "this_week": "20M",
+      "last_week": "20M",
+      "change": "–",
+      "status": "No change / data needed",
+      "source": "Deck p.5 (a16z)"
+    },
+    {
+      "metric": "Share of companion traffic (Top 50)",
+      "this_week": "47%",
+      "last_week": "47%",
+      "change": "–",
+      "status": "No change / data needed",
+      "source": "Our calc."
+    },
+    {
+      "metric": "Annualised revenue",
+      "this_week": "8-figure+",
+      "last_week": "8-figure+",
+      "change": "–",
+      "status": "No change / data needed",
+      "source": "Deck p.5"
+    },
+    {
+      "metric": "Retention (D1 / D7 / D30)",
+      "this_week": "–",
+      "last_week": "–",
+      "change": "–",
+      "status": "No change / data needed",
+      "source": "—"
+    },
+    {
+      "metric": "Payer conversion · ARPPU · CAC payback",
+      "this_week": "–",
+      "last_week": "–",
+      "change": "–",
+      "status": "No change / data needed",
+      "source": "—"
+    },
+    {
+      "metric": "Requests / 30 days (peak day)",
+      "this_week": "10B+ (400M+)",
+      "last_week": "10B+ (400M+)",
+      "change": "–",
+      "status": "No change / data needed",
+      "source": "Deck p.11"
+    },
+    {
+      "metric": "Postgres database size",
+      "this_week": "1.81TB",
+      "last_week": "1.81TB",
+      "change": "–",
+      "status": "No change / data needed",
+      "source": "Deck p.11"
+    },
+    {
+      "metric": "Merged PRs / month",
+      "this_week": "400–500+",
+      "last_week": "400–500+",
+      "change": "–",
+      "status": "No change / data needed",
+      "source": "Deck p.11"
+    },
+    {
+      "metric": "Roadmap: languages · video · live · AR/VR",
+      "this_week": "Announced",
+      "last_week": "Announced",
+      "change": "–",
+      "status": "No change / data needed",
+      "source": "Deck p.6"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-03",
+      "mark": "down",
+      "headline": "Character.AI names auction winner; adult users' chat histories would transfer to buyer",
+      "summary": "On 2 Dec Character.AI said Smirks and Pangs (backed by Octave Advisors) won with a bid worth over $32M. If the court approves, adult chats transfer; under-18 accounts are excluded. A sale hearing is set for 7–8 Dec, after 42 attorneys general objected to an earlier version. Category item: a rival in transition is an acquisition opening for EverAI, and regulators treat companion-chat data as highly sensitive.",
+      "source_name": "Malwarebytes",
+      "url": "https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it"
+    },
+    {
+      "date": "2026-12-04",
+      "mark": "down",
+      "headline": "Missouri bill would bar minors from AI companion chatbots and require age verification",
+      "summary": "Pre-filed by Rep. Scott Miller ahead of the 2027 session; it covers recreational, relational or companion chatbots, but not customer-service bots, voice assistants or in-game AI. No age-check method, enforcement agency or penalty yet. Category item: one more US state moving toward mandatory age verification.",
+      "source_name": "KY3",
+      "url": "https://www.ky3.com/2026/12/04/missouri-bill-would-bar-minors-ai-companion-chatbots/"
+    },
+    {
+      "date": "2026-12-02",
+      "mark": "flat",
+      "headline": "EU AI Act: marking deadline for existing generative AI systems passed",
+      "summary": "Generative systems already on the EU market before 2 Aug 2026 had until 2 Dec 2026 to apply machine-readable marking of AI-generated content (Art. 50(2)); the chatbot-disclosure duty (Art. 50(1)) has applied since August. Relevant to Candy.ai's images and video for EU users.",
+      "source_name": "European Commission (FAQ)",
+      "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    }
+  ],
+  "peer_commentary": [
+    {
+      "mark": "down",
+      "lead": "Content & interactive entertainment −5.3% (median).",
+      "text": "Kaiser (China) Culture −10.9%, Shanghai Film −7.6%, Netflix −4.8%. Content names gave back last week's gains; there is no read-across yet to the value of EverAI's video and Shorts push."
+    },
+    {
+      "mark": "flat",
+      "lead": "Acquisition & ad-tech −1.2%.",
+      "text": "Invibes Advertising −23.0% was the basket's biggest faller; the rest were mixed. No clear signal on paid-acquisition costs."
+    },
+    {
+      "mark": "flat",
+      "lead": "Trust, safety & payments +0.3%.",
+      "text": "DBAPPSecurity +29.2% and Trend Micro +8.5% (at its 52-week high) show demand for security and safety tools; Visa is flat, 1.3% below its high. Payment rails are steady, but this says nothing about adult-category access."
+    },
+    {
+      "mark": "up",
+      "lead": "AI compute, devices & XR +5.4%.",
+      "text": "Samsung +5.4%, Advantest +5.1%, Tobii +45.8% (from a very low base, still 68.5% below its high). Firm compute names support, but do not yet lower, the cost of EverAI's video and live features."
+    }
+  ],
+  "next_steps": [
+    {
+      "n": 1,
+      "action": "Make the growth dashboard weekly",
+      "phase": "Now",
+      "status": "No change / data needed"
+    },
+    {
+      "n": 2,
+      "action": "Win back dormant users using Memory",
+      "phase": "Now",
+      "status": "No change / data needed"
+    },
+    {
+      "n": 3,
+      "action": "Localisation sprint: top 5 non-English markets",
+      "phase": "Now",
+      "status": "No change / data needed"
+    },
+    {
+      "n": 4,
+      "action": "Make payments resilient (several PSPs, chargeback watch)",
+      "phase": "Now",
+      "status": "No change / data needed"
+    },
+    {
+      "n": 5,
+      "action": "Package AI video stories as a premium tier",
+      "phase": "Next",
+      "status": "No change / data needed"
+    },
+    {
+      "n": 6,
+      "action": "Scale Creators as an acquisition channel",
+      "phase": "Next",
+      "status": "No change / data needed"
+    },
+    {
+      "n": 7,
+      "action": "Build owned channels (SEO, community, referrals)",
+      "phase": "Next",
+      "status": "No change / data needed"
+    },
+    {
+      "n": 8,
+      "action": "Scale out the data tier before 100M",
+      "phase": "Next",
+      "status": "No change / data needed"
+    },
+    {
+      "n": 9,
+      "action": "Launch AI live streaming on the Cam foundation",
+      "phase": "Later",
+      "status": "No change / data needed"
+    },
+    {
+      "n": 10,
+      "action": "SFW sister products, starting with the interactive-story app",
+      "phase": "Later",
+      "status": "No change / data needed"
+    },
+    {
+      "n": 11,
+      "action": "Keep AR/VR as a small option",
+      "phase": "Later",
+      "status": "No change / data needed"
+    }
+  ],
+  "risks": [
+    {
+      "lead": "Payment and banking access:",
+      "text": "a processor or acquiring bank exits the adult category."
+    },
+    {
+      "lead": "Regulation:",
+      "text": "age-verification and AI-companion rules tighten across key markets."
+    },
+    {
+      "lead": "Inference costs:",
+      "text": "video and live streaming lift GPU cost per user faster than ARPU."
+    },
+    {
+      "lead": "Competition from general assistants",
+      "text": "(ChatGPT, Meta AI) adding companion features."
+    },
+    {
+      "lead": "Platform gatekeepers:",
+      "text": "app-store policy limits mobile reach for the core product."
+    },
+    {
+      "lead": "Data-tier scaling:",
+      "text": "the database becomes a bottleneck before 100M."
+    },
+    {
+      "lead": "New: Chat-data liability.",
+      "text": "The Character.AI sale shows regulators will act over intimate chat data; EverAI's retention, deletion and transfer terms need to stand up to the same scrutiny."
+    }
+  ],
+  "watchlist": [
+    "Weekly DAU/MAU and D1/D7/D30 retention.",
+    "Payer conversion, ARPPU, CAC by channel and payback months.",
+    "Language rollout order and date of the first non-English launch.",
+    "Adoption of Cam, Roulette, Shorts and Creators (share of DAU).",
+    "Payment approval rate and chargeback ratio by PSP.",
+    "Go/no-go on a 4–6 week web MVP for the interactive-story concept.",
+    "Character.AI sale hearing (7–8 Dec): buyer approval and conditions on user data.",
+    "Missouri bill text when the session opens; other state bills requiring age verification.",
+    "Apple 18+ declarations due 12 Jan 2027; whether Google Play acts on Talkie or other companion apps.",
+    "EU AI Act Art. 50(2): confirm Candy.ai images and video carry machine-readable AI marking."
+  ],
+  "bottom_line": "Outlook POSITIVE, unchanged; all company data carried over. The week's signal is regulatory: verified age checks and careful chat-data handling are becoming the price of operating (actions 1 and 4 remain the priority).",
+  "sources": [
+    "EverAI Candidate Handbook (privacy notice dated 07 Apr 2026).",
+    "a16z Top 50 Gen AI Web Products (Similarweb PRO), as reproduced in the deck.",
+    "Yahoo Finance chart API (live peer prices to 4 Dec 2026).",
+    "https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it",
+    "https://www.ky3.com/2026/12/04/missouri-bill-would-bar-minors-ai-companion-chatbots/",
+    "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+  ],
+  "kpi_note": "All company KPIs carried over from Week 48: no dated, cited source gave new EverAI figures in 28 Nov – 4 Dec 2026. Review-site figures are not used.",
+  "news_search_note": "Searched with WebSearch on 5 Dec 2026: \"Candy.ai\" OR \"EverAI\" news; AI companion app regulation age verification; Character.AI bankruptcy sale; AI companion startup funding/launch; payment processor adult AI / app store AI companion policy; EU AI Act Art. 50 deadline; Talkie Google Play; UK Ofcom / Australia eSafety companion chatbots. No Candy.ai/EverAI company news dated in the window was found (only review-site pages, which are not used). Apple's removal of Talkie (25–27 Nov) predates the window and is not listed. Pages opened to confirm: KY3, Malwarebytes, European Commission FAQ; Forbes (3 Dec) returned 403 and is not cited."
+}
